@@ -1,0 +1,4 @@
+(executable
+ (public_name cses)
+ (name main)
+ (libraries cses))

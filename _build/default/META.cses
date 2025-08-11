@@ -1,0 +1,6 @@
+description = ""
+requires = ""
+archive(byte) = "cses.cma"
+archive(native) = "cses.cmxa"
+plugin(byte) = "cses.cma"
+plugin(native) = "cses.cmxs"
