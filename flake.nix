@@ -25,6 +25,7 @@
             ocamlPackages.findlib
             ocamlPackages.odoc
             ocamlPackages.ppx_inline_test
+            ocamlPackages.ocamlformat
           ];
 
           shellHook = ''
@@ -38,4 +39,3 @@
       }
     );
 }
-
