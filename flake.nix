@@ -24,8 +24,8 @@
             ocamlPackages.dune_3
             ocamlPackages.findlib
             ocamlPackages.odoc
-            ocamlPackages.ppx_inline_test
             ocamlPackages.ocamlformat
+            ocamlPackages.ounit2
           ];
 
           shellHook = ''
@@ -33,6 +33,7 @@
             echo "Available commands:"
             echo "  dune build    - Build the project"
             echo "  dune exec cses - Run the main executable"
+            echo "  dune runtest  - Run all tests"
             echo "  dune utop     - Start OCaml REPL with project loaded"
           '';
         };
